@@ -147,7 +147,7 @@ const Hero = () => {
       {/* Center Content Overlay */}
       <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none z-10">
         <div ref={subheadingRef} className="overflow-hidden mb-4">
-          <p className="font-inter text-xs sm:text-sm tracking-[0.3em] uppercase text-gold font-medium">
+          <p className="font-inter text-xs sm:text-sm tracking-[0.3em] uppercase text-charcoal font-medium drop-shadow-[0_0_3px_rgba(255,255,255,0.9)]">
             {'Dr. Margaret Lubaale'.split('').map((char, i) => (
               <span key={i} className="char inline-block">
                 {char === ' ' ? '\u00A0' : char}
